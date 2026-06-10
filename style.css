@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    color: #7C7EAD;
+    font-size: 25px;
+}
+a{
+    text-decoration: none;
+}
+
+header{
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    width: calc(100% - 128px);
+    z-index: 20;
+    background-color: #D7C8C8
+}
+
+.Logo_a{
+    font-size: 80px;
+
+}
+.Logo_p{
+    font-size: 80px;
+    z-index: 50;
+    position: relative;
+    padding: 20px 60px ;
+}
+.nav_header{
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    padding: 10px 30px;
+    border: #E3F0D0;
+    border-style: solid;
+    border-width: 8px;
+    border-radius: 40px;
+    background: #F0D0E0;
+    font-size: 20px;
+}
+
+.link_header{
+    text-decoration: none;
+
+}
+
+.treugolnik{
+    position: absolute;
+    z-index: 30;
+    top: 0;
+    left: 0;
+}
+
+.welcome{
+    background: #D7C8C8;
+    width: 100%;
+    height: 100vh;
+}
+
+.content_welcome{
+    display: flex;
+    flex-direction: column;
+    gap: 20px; 
+    justify-content: center; 
+    z-index: 40;
+    width: 100%;
+    height: 100%;
+}
+
+.text_welcome{
+    position: relative;
+    z-index: 30;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+h1 {
+    font-size: 60px;
+}
+.paragraf_welcome{
+    max-width: 65ch;
+}
+
+.container{
+    padding: 100px 400px;
+    margin: 0 auto;
+}
+
+.about{
+    background: #E3F0D0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.text_about{
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+h2{
+    font-size: 48px;
+}
+.description_about{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 35ch;
+}
+
+.college{
+    padding: 20px 40px;
+    background-color: #F0D0E0;
+    border-radius: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.institution{
+    color: #7c7ead83;
+
+}
+
+.works{
+    background-color: #D7C8C8;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.works_block{
+    justify-content: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr;  
+    gap: 20px;
+}
+
+.img_works{
+    width: 500px;
+    height: auto;
+}
+.img_works:nth-child(5) {
+  grid-column: span 2; 
+  justify-self: center;  
+  text-align: center;
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    background-color: #E3F0D0;
+}
+
+.link_footer{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
